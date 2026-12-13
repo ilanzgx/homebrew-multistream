@@ -1,14 +1,14 @@
 cask "multistream" do
-  version "0.20.0"
+  version "0.21.0"
 
   on_arm do
     url "https://github.com/ilanzgx/multistream/releases/download/v#{version}/Multistream-macos-arm64.dmg"
-    sha256 "82dd505d1ddd629abbd53ca2f94849db4d9624441c88678b9244adbd9c9e6e4a"
+    sha256 "dce8b3202aba767adab3140e0bb7a95d6d014c107886f40986759eb5d8c4eaee"
   end
 
   on_intel do
     url "https://github.com/ilanzgx/multistream/releases/download/v#{version}/Multistream-macos-x64.dmg"
-    sha256 "d5383d616c6a7dd5cff600753579237511579a608c2a065d22bf75350375380f"
+    sha256 "8b3dff1b3759ef27eafbdfc07354ef0bdc13b8d07cc9bd7b55d3ff0c87e1e937"
   end
 
   name "Multistream"
